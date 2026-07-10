@@ -23,18 +23,6 @@ https://mmdhosseinfazli.github.io/coffee-shop-tailwind/
 - Tailwind CSS v4
 - JavaScript
 
-## 📂 Project Structure
-
-```
-.
-├── public
-├── src
-├── images
-├── fonts
-├── index.html
-└── README.md
-```
-
 ## 📚 What I Learned
 
 - Tailwind CSS v4
